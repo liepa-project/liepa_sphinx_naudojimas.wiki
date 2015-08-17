@@ -1,3 +1,7 @@
+# Pradžiai
+
+Pradėkite nuo paprastesnių atvejų: [[Atpažintuvo-pagrindiniai-parametrai]]  
+
 # Garso šaltinis
 | Parametras | Paaiškinimas |
 | ------------- |:-------------:| 
