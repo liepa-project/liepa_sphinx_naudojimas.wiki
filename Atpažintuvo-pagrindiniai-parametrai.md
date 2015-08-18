@@ -11,4 +11,4 @@ Norint kad atpažintų tariamas frazes su mikrofonu atžpažintuvo komanda turi 
 | -dict \<KELIAS_IKI_BYLOS\>| atpažinimo variklio žodynas |
 | -inmic yes | atpažinti tiesiai iš mikrofono |
 
-Gauti visus parametrus paleiskit paleidžiamąją bylą: pocketsphinx_continuous
+Sužinoti visus parametrus paleiskit paleidžiamąją bylą: pocketsphinx_continuous.exe
